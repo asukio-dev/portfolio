@@ -24,7 +24,7 @@ b, strong { color: var(--encre); font-weight: 600; }
 main, .haut, .bas { width: min(100% - 40px, 920px); margin-inline: auto; }
 
 /* Barre du haut */
-.haut { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 0; }
+.haut { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 16px; padding: 22px 0; }
 .signature { font-family: var(--titre); font-weight: 700; font-size: 18px; color: var(--encre); text-decoration: none; white-space: nowrap; }
 .haut nav { display: flex; gap: 18px; font-size: 15px; }
 .haut nav a { text-decoration: none; color: var(--doux); padding: 4px 0; }
