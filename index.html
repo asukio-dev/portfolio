@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mikhail Bakoyan - Portfolio</title>
+<meta name="description" content="Développeur en recherche d'alternance à Reims. Deux projets expliqués simplement : un serveur de jeu en ligne et un simulateur de bourse automatique.">
+<meta property="og:title" content="Mikhail Bakoyan - Portfolio">
+<meta property="og:description" content="Développeur en recherche d'alternance à Reims. Mes projets, expliqués simplement.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1c2254">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23e8335a'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='28' text-anchor='middle' fill='white'%3EMB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="haut">
+  <a class="signature" href="#top">Mikhail Bakoyan</a>
+  <nav>
+    <a href="#projets">Projets</a>
+    <a href="#outils">Outils</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="accueil">
+    <p class="surtitre">Reims · En recherche d'alternance</p>
+    <h1>Je fabrique des outils et des jeux en ligne. Je cherche une entreprise où continuer à apprendre.</h1>
+    <p class="chapo">Je programme depuis 2023. J'ai appris seul, en montant mes propres serveurs de jeu, puis des programmes qui travaillent tout seuls. Cette page montre deux de mes projets, expliqués sans jargon.</p>
+    <div class="actions">
+      <a class="bouton plein" href="mailto:bakoyanmikhail12@gmail.com">M'écrire</a>
+      <a class="bouton" href="CV_Mikhail_Bakoyan.pdf">Voir mon CV (PDF)</a>
+    </div>
+    <dl class="reperes">
+      <div><dt>Rythme</dt><dd>4&nbsp;jours en entreprise, 1&nbsp;jour en formation</dd></div>
+      <div><dt>Formation visée</dt><dd>Concepteur Développeur d'Applications, ISCOD</dd></div>
+      <div><dt>Disponible</dt><dd>Tout de suite, à Reims ou à distance</dd></div>
+    </dl>
+  </section>
+
+  <section id="projets" class="projet">
+    <div class="entete">
+      <span class="numero">01</span>
+      <div>
+        <h2>Un serveur de jeu de rôle en ligne</h2>
+        <p class="fiche">Garry's Mod · Lua · MySQL · depuis 2023</p>
+      </div>
+    </div>
+
+    <aside class="cestquoi">
+      <strong>C'est quoi, exactement&nbsp;?</strong>
+      Garry's Mod est un jeu vidéo que l'on a le droit de modifier. Un «&nbsp;serveur&nbsp;», c'est le monde en ligne où les joueurs se retrouvent. Rien n'y existe par défaut&nbsp;: chaque menu, chaque boutique, chaque quête doit être programmé. C'est ce que je fais.
+    </aside>
+
+    <ul class="chiffres">
+      <li><b>43</b><span>fonctionnalités programmées, une par une</span></li>
+      <li><b>50&nbsp;000</b><span>lignes de code écrites, et plus</span></li>
+      <li><b>3&nbsp;ans</b><span>de travail régulier dessus</span></li>
+    </ul>
+
+    <figure class="capture grande">
+      <a href="img/reglages.jpg"><img src="img/reglages.jpg" width="1600" height="900" alt="Écran de réglages du jeu&nbsp;: sept catégories à gauche, des interrupteurs et un curseur à droite." loading="lazy"></a>
+      <figcaption><b>L'écran de réglages.</b> 80 options rangées en 7 catégories. Chaque changement s'applique tout de suite et reste enregistré pour la prochaine connexion.</figcaption>
+    </figure>
+
+    <h3>Ce que j'ai construit</h3>
+    <div class="familles">
+      <div>
+        <h4>Pour jouer</h4>
+        <p>Quêtes, missions, donjons, combats, pêche, fabrication d'objets, animaux de compagnie.</p>
+      </div>
+      <div>
+        <h4>Pour jouer ensemble</h4>
+        <p>Groupes, guildes, factions, messagerie, discussion écrite, duels entre joueurs.</p>
+      </div>
+      <div>
+        <h4>Pour s'y retrouver</h4>
+        <p>Menus, carte, tutoriel pour les débutants, profil du joueur, réglages.</p>
+      </div>
+      <div>
+        <h4>Pour faire vivre le serveur</h4>
+        <p>Boutique, événements, succès à débloquer, classement, récompenses de saison.</p>
+      </div>
+    </div>
+
+    <div class="duo">
+      <figure class="capture">
+        <a href="img/notifications.jpg"><img src="img/notifications.jpg" width="1600" height="600" alt="Messages affichés en jeu&nbsp;: quête terminée, arme équipée, pas assez de magie, et suivi de l'objectif." loading="lazy"></a>
+        <figcaption><b>Les messages en cours de partie.</b> Vert pour une réussite, rouge pour une erreur. À droite, l'objectif du moment et la distance restante.</figcaption>
+      </figure>
+      <figure class="capture">
+        <a href="img/menu-joueur.jpg"><img src="img/menu-joueur.jpg" width="680" height="330" alt="Menu d'interaction avec un autre joueur&nbsp;: profil, inviter au groupe, ajouter en ami, défier en duel, saluer." loading="lazy"></a>
+        <figcaption><b>Le menu entre joueurs.</b> Il s'ouvre quand on s'approche de quelqu'un&nbsp;: voir son profil, l'inviter, l'ajouter en ami.</figcaption>
+      </figure>
+    </div>
+
+    <h3>Ce que ça m'a appris</h3>
+    <ul class="acquis">
+      <li><b>Découper un gros projet.</b> Une fonctionnalité, un module. Si l'un tombe en panne, les autres continuent de tourner.</li>
+      <li><b>Ne jamais perdre une donnée.</b> Comptes, objets, progression&nbsp;: tout est rangé dans une base de données et sauvegardé.</li>
+      <li><b>Chercher une panne avec méthode.</b> Reproduire le problème, isoler la cause, corriger, vérifier. Pas au hasard.</li>
+      <li><b>Écouter ceux qui utilisent.</b> Les joueurs disent vite ce qui ne va pas. J'ai pris l'habitude de répondre et de corriger.</li>
+    </ul>
+  </section>
+
+  <section class="projet">
+    <div class="entete">
+      <span class="numero">02</span>
+      <div>
+        <h2>Un simulateur de bourse qui tourne tout seul</h2>
+        <p class="fiche">Python · prix réels de la bourse · Excel · 2026</p>
+      </div>
+    </div>
+
+    <aside class="cestquoi">
+      <strong>L'idée</strong>
+      Tester une méthode d'investissement sans risquer un seul euro. Le programme récupère chaque soir les vrais prix de la bourse, décide d'acheter ou de vendre selon des règles fixes, et note tout. L'argent, lui, est fictif.
+    </aside>
+
+    <h3>Ce qui se passe chaque soir, sans moi</h3>
+    <ol class="etapes">
+      <li><b>19&nbsp;h.</b> L'ordinateur lance le programme de lui-même, du lundi au vendredi.</li>
+      <li><b>Les prix.</b> Il télécharge les cours du jour.</li>
+      <li><b>La décision.</b> Il applique les règles, puis passe par des contrôles de sécurité. Exemple&nbsp;: s'il a perdu 15&nbsp;%, il vend tout et s'arrête.</li>
+      <li><b>Le compte rendu.</b> Il écrit ce qu'il a fait et pourquoi, et met à jour un tableau qui s'ouvre dans Excel.</li>
+    </ol>
+
+    <figure class="capture grande clair">
+      <a href="img/backtest.png"><img src="img/backtest.png" width="1320" height="840" alt="Graphique comparant deux courbes de 2010 à 2026&nbsp;: acheter et garder monte à 70&nbsp;897 euros, la stratégie reste à 8&nbsp;949 euros." loading="lazy"></a>
+      <figcaption><b>Le test sur seize ans de prix réels.</b> En orange&nbsp;: acheter une fois et ne plus toucher à rien. En bleu&nbsp;: ma méthode. Le graphique est produit par le programme.</figcaption>
+    </figure>
+
+    <div class="verdict">
+      <h3>Le résultat, honnêtement</h3>
+      <p>Ma méthode fait moins bien que d'acheter et d'attendre&nbsp;: <b>8&nbsp;949&nbsp;€</b> à l'arrivée contre <b>70&nbsp;897&nbsp;€</b>, pour 10&nbsp;000&nbsp;€ de départ. Le contrôle de sécurité a fait son travail, il a tout arrêté en 2019. Mais la méthode n'était pas la bonne.</p>
+      <p>C'est précisément à ça que sert un test&nbsp;: l'apprendre avec de l'argent fictif, pas avec le sien.</p>
+    </div>
+
+    <h3>Ce que ça m'a appris</h3>
+    <ul class="acquis">
+      <li><b>Automatiser une tâche de bout en bout.</b> Du déclenchement à heure fixe jusqu'au compte rendu, sans intervention.</li>
+      <li><b>Prévoir ce qui peut mal tourner.</b> Ordinateur éteint plusieurs jours&nbsp;? Le programme rattrape les jours manqués. Lancé deux fois par erreur&nbsp;? La seconde fois, il ne fait rien.</li>
+      <li><b>Produire des documents lisibles par tous.</b> Un tableau Excel et un résumé en français, pas seulement du code.</li>
+    </ul>
+  </section>
+
+  <section id="outils" class="outils">
+    <h2>Les outils que j'utilise</h2>
+    <p class="intro">Avec, pour chacun, à quoi il sert vraiment.</p>
+    <div class="grille">
+      <div>
+        <h3>Programmer</h3>
+        <dl>
+          <dt>HTML et CSS</dt><dd>Construire une page web et lui donner son apparence.</dd>
+          <dt>JavaScript</dt><dd>La rendre interactive&nbsp;: boutons, formulaires, menus.</dd>
+          <dt>Lua</dt><dd>Créer les fonctionnalités d'un jeu en ligne.</dd>
+          <dt>Python</dt><dd>Automatiser des tâches répétitives. J'en connais les bases.</dd>
+        </dl>
+      </div>
+      <div>
+        <h3>Ranger et faire tourner</h3>
+        <dl>
+          <dt>MySQL, SQLite</dt><dd>Des bases de données&nbsp;: enregistrer des informations et les retrouver.</dd>
+          <dt>Serveurs Linux et Windows</dt><dd>Les installer, les mettre à jour, les sauvegarder.</dd>
+          <dt>Git</dt><dd>Garder l'historique de chaque changement dans le code.</dd>
+        </dl>
+      </div>
+      <div>
+        <h3>Travailler au bureau</h3>
+        <dl>
+          <dt>Excel, Google Sheets</dt><dd>Tableaux, formules, tris et filtres.</dd>
+          <dt>Word, Google Docs</dt><dd>Rédiger et mettre en page un document.</dd>
+          <dt>Google Drive</dt><dd>Classer et partager des fichiers à plusieurs.</dd>
+        </dl>
+      </div>
+      <div>
+        <h3>Gagner du temps</h3>
+        <dl>
+          <dt>Claude, ChatGPT</dt><dd>Des assistants d'intelligence artificielle. Je m'en sers comme d'une calculatrice&nbsp;: pour aller plus vite, pas pour réfléchir à ma place. Je relis et je teste tout.</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="parcours">
+    <h2>Mon parcours</h2>
+    <ol>
+      <li><time>2023</time><p>Premiers programmes et premier serveur de jeu. J'apprends seul, par la pratique.</p></li>
+      <li><time>2024</time><p>Premières pages web, premiers outils automatisés.</p></li>
+      <li><time>2025 - 2026</time><p>Une année à l'Université de Reims Champagne-Ardenne, après un baccalauréat général.</p></li>
+      <li><time>Aujourd'hui</time><p>Admission en cours à l'ISCOD pour le titre de Concepteur Développeur d'Applications. Il me manque l'entreprise.</p></li>
+    </ol>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Une alternance à proposer, ou simplement une question&nbsp;?</h2>
+    <a class="bouton plein grand" href="mailto:bakoyanmikhail12@gmail.com">bakoyanmikhail12@gmail.com</a>
+    <p class="details">Reims (51100) · Permis B · Télétravail possible · <a href="CV_Mikhail_Bakoyan.pdf">CV en PDF</a></p>
+  </section>
+
+</main>
+
+<footer class="bas">Mikhail Bakoyan · 2026</footer>
+
+</body>
+</html>
